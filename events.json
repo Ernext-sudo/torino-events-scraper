@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-02T08:21:26",
+ "generated_at": "2026-12-03T13:01:22",
  "city": "Torino",
  "sources": [
   {
@@ -100,7 +100,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "d1a23ea66c2dc2c5"
   },
   {
@@ -119,7 +119,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "49347f61aed6d132"
   },
   {
@@ -138,7 +138,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/04/gusto-della-storia-mostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b308ef58cf247ebe"
   },
   {
@@ -157,7 +157,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "d9e3ab7bb50ddeee"
   },
   {
@@ -176,7 +176,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "5b2dc06c34fc296f"
   },
   {
@@ -195,7 +195,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/01/onde-2026-concerti-ingressi-gratuiti-museo-egizio-torino-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "59d8be0edf79f0b9"
   },
   {
@@ -214,7 +214,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/fan-ho-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "abc5690a7bb9528c"
   },
   {
@@ -233,7 +233,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/star-trek-60-mostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "bc4a3da5bb530f70"
   },
   {
@@ -252,7 +252,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/gillo-pontecorvo-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f90f6338e785a1d9"
   },
   {
@@ -271,7 +271,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "b4bfe155c04a2628"
   },
   {
@@ -290,7 +290,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "1718210a2a107a01"
   },
   {
@@ -309,7 +309,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/world-press-photo-2026-torino-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "796512f75b755280"
   },
   {
@@ -328,7 +328,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/caveau-mostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "d8c99ee45e8d2086"
   },
   {
@@ -347,8 +347,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "e1eadffe8107e418"
+  },
+  {
+   "title": "Atelier dei moderni: Picasso, Matisse, Braque e Bacon in mostra alla Reggia di Venaria",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/atelier-moderni-mostra-venaria-2026-2027/",
+   "description": "Reggia di Venaria Reale · Piazza della Repubblica, 4 Venaria Reale · Mostre",
+   "category": "mostre",
+   "venue": "Reggia di Venaria Reale",
+   "address": "Piazza della Repubblica, 4 Venaria Reale",
+   "lat": null,
+   "lon": null,
+   "start": "2026-10-02T09:30:00",
+   "end": "2027-02-14T00:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/atelier-moderni-mostra-venaria-2026-2027-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "5a4c4ebae9e1a8f8"
   },
   {
    "title": "Cento anni di connessioni, a Torino una mostra gratuita celebra la storia dell’Elenco telefonico",
@@ -366,7 +385,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/cento-anni-di-connessioni-mostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a02d28be196fdd39"
   },
   {
@@ -385,7 +404,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "02f78d150a8df52d"
   },
   {
@@ -404,7 +423,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/jessica-lange-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "aded42befe061bca"
   },
   {
@@ -423,7 +442,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/palavela-on-ice-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b667f4767bd53a5a"
   },
   {
@@ -442,7 +461,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "9e187754a7f3996f"
   },
   {
@@ -461,7 +480,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/fiera-tartufo-bianco-alba-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f5a092f26433ed26"
   },
   {
@@ -480,7 +499,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/corpo-citta-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "9594cbb8dc08db87"
   },
   {
@@ -499,7 +518,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "94a86fbb995c137a"
   },
   {
@@ -518,7 +537,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/letizia-battaglia-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "ce3099ee93a62ca5"
   },
   {
@@ -537,7 +556,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/a-tavola-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "e52edbe268a93cdf"
   },
   {
@@ -556,7 +575,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "7c9ffb743725bd7d"
   },
   {
@@ -575,7 +594,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/verdi-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7a221fb185e0dbb9"
   },
   {
@@ -594,7 +613,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/banksy-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "047202326c0c50fe"
   },
   {
@@ -613,7 +632,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/scena-aperta-teatro-carignano-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f009f291a7c3a5ac"
   },
   {
@@ -632,7 +651,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/song-dong-mostra-torino-2026-1-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "9058f2c30c4a92f5"
   },
   {
@@ -651,7 +670,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/luci-artista-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7e76c5923a9546df"
   },
   {
@@ -670,7 +689,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/negozio-natale-torino-via-lagrange-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f158c19e8f53cfa2"
   },
   {
@@ -689,7 +708,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/giorgio-de-chirico-mostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "3d6ccf217f72e0b8"
   },
   {
@@ -708,7 +727,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "b4438567d9553773"
   },
   {
@@ -727,7 +746,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/marisa-merz-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7184497988c9de4c"
   },
   {
@@ -746,7 +765,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "f8a92278c43e454e"
   },
   {
@@ -765,7 +784,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "5b37ecf8b831a6fb"
   },
   {
@@ -784,7 +803,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/alberto-savinio-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "88e7fdd8febc72f3"
   },
   {
@@ -803,7 +822,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "1f658944a72b7ecd"
   },
   {
@@ -822,7 +841,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/yayoi-kusama-torino-mostra-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "3180c858c26e4748"
   },
   {
@@ -841,7 +860,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "2e47e76339779f35"
   },
   {
@@ -860,7 +879,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/vestire-le-muse-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a77191410665bd2a"
   },
   {
@@ -879,7 +898,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "92ba531cbb37e8e7"
   },
   {
@@ -898,7 +917,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "f7cbae20368bebcd"
   },
   {
@@ -917,7 +936,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://citynews-torinotoday.stgy.ovh/~media/horizontal-mid/48746465110406/coverarticolo-1-4.jpg",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "12a3be46f124d071"
   },
   {
@@ -936,7 +955,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/magico-paese-natale-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "c5892cea8657deff"
   },
   {
@@ -955,14 +974,14 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/villaggio-natale-torino-outlet-village-2026-2-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "aeb3ca2897ed4da4"
   },
   {
    "title": "Riaperto il rifugio antiaereo di Grugliasco: le giornate di apertura straordinaria in cui visitarlo gratuitamente",
    "source_id": "torinotoday_eventi",
    "url": "https://www.torinotoday.it/eventi/rifugio-antiaereo-grugliasco-apertura-straordinaria-gratuita.html",
-   "description": "Escursioni · Parco Culturale Le Serre",
+   "description": "Torino Parco Culturale Le Serre",
    "category": "eventi",
    "venue": "Parco Culturale Le Serre",
    "address": "",
@@ -973,8 +992,8 @@
    "all_day": true,
    "date_confidence": "high",
    "price": "",
-   "image": "https://citynews-torinotoday.stgy.ovh/~media/horizontal-mid/1384731330310/ri-mu-grugliasco-rifugio-storico.jpg",
-   "fetched_at": "2026-12-02T08:21:16",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "b2726dadee44b283"
   },
   {
@@ -993,7 +1012,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/mercatino-angeli-sordevolo-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a91f4156cccf18b7"
   },
   {
@@ -1012,7 +1031,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "51e7eb9f45976107"
   },
   {
@@ -1031,27 +1050,8 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/mostra-lego-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "fd72f71b8f4e435f"
-  },
-  {
-   "title": "Al via il Torino Film Festival, le star del cinema sfilano sotto la Mole: chi arriva in città e il programma",
-   "source_id": "torinotoday_eventi",
-   "url": "https://www.torinotoday.it/eventi/cinema/programma-film-festival-2026-anderson-travolta-de-medeiros.html",
-   "description": "Luoghi diffusi",
-   "category": "eventi",
-   "venue": "Luoghi diffusi",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-11-24T00:00:00",
-   "end": "2026-12-02T00:00:00",
-   "all_day": true,
-   "date_confidence": "high",
-   "price": "",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
-   "id": "1abd4ec62ac336f9"
   },
   {
    "title": "Torino Film Festival 2026",
@@ -1069,46 +1069,8 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "a3adc72f1115f8ad"
-  },
-  {
-   "title": "Torino Film Festival, le star del cinema sfilano sotto la Mole e la città è protagonista pure sul grande schermo",
-   "source_id": "bobobo",
-   "url": "https://www.bobobo.it/torino/eventi/torino-film-festival--le-star-del-cinema-sfilano-sotto-la-mole-e-la-citt------protagonista-pure-sul-grande-schermo-e7356101",
-   "description": "Torino Luoghi diffusi",
-   "category": "eventi",
-   "venue": "Torino Luoghi diffusi",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-11-24T00:00:00",
-   "end": "2026-12-02T00:00:00",
-   "all_day": true,
-   "date_confidence": "high",
-   "price": "",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
-   "id": "13d8dbc2639d7632"
-  },
-  {
-   "title": "Torino Film Festival 2026: le date e la retrospettiva su Marilyn Monroe",
-   "source_id": "guidatorino_eventi_html",
-   "url": "https://www.guidatorino.com/eventi-torino/torino-film-festival-2026-date/",
-   "description": "Torino · Torino Torino · Cinema",
-   "category": "eventi",
-   "venue": "Torino",
-   "address": "Torino Torino",
-   "lat": null,
-   "lon": null,
-   "start": "2026-11-24T10:00:00",
-   "end": "2026-12-02T00:00:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://www.guidatorino.com/wp-content/uploads/2026/01/torino-film-festival-2026-date-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
-   "id": "5cb9bbf52cad5d51"
   },
   {
    "title": "Preshow al Teatro Carignano di Torino: visite guidate dietro le quinte prima dello spettacolo",
@@ -1126,7 +1088,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/preshow-teatro-carignano-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "59afbc8329e56d4e"
   },
   {
@@ -1145,7 +1107,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "324a50327c32441a"
   },
   {
@@ -1164,7 +1126,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "1badfb99285446a3"
   },
   {
@@ -1183,7 +1145,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "bcda9ae43dbe5fcc"
   },
   {
@@ -1202,7 +1164,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "4d9829b426992715"
   },
   {
@@ -1221,7 +1183,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "78b5ab41660c7378"
   },
   {
@@ -1240,7 +1202,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "54a39dadbb8a463a"
   },
   {
@@ -1259,7 +1221,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "/images/logo_bobobo_16x16.png",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "117554ffd1e1908f"
   },
   {
@@ -1278,7 +1240,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/natale-in-giostra-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "45b82da7b14539ac"
   },
   {
@@ -1297,7 +1259,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/natale-e-reale-stupinigi-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "6a0870b06fa581af"
   },
   {
@@ -1316,7 +1278,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "4f922855ce817b84"
   },
   {
@@ -1335,7 +1297,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "9f3350fbddfdbc69"
   },
   {
@@ -1354,7 +1316,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "/images/logo_bobobo_16x16.png",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "9f31d2fa2b4a19e2"
   },
   {
@@ -1373,7 +1335,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/natale-mercato-centrale-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "88a29f171d51dd5a"
   },
   {
@@ -1392,7 +1354,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/teatrino-natale-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "64f71a693c3a3b5f"
   },
   {
@@ -1411,7 +1373,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:25",
+   "fetched_at": "2026-12-03T13:01:18",
    "id": "d239834c105bf8cc"
   },
   {
@@ -1430,7 +1392,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/natale-2026-torino-eventi-diffusi-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "d7de096243fee01b"
   },
   {
@@ -1449,7 +1411,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/calendario-avvento-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "75a88b16c6271381"
   },
   {
@@ -1468,7 +1430,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/madre-courage-suoi-figli-lunetta-savino-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "77710db81334a741"
   },
   {
@@ -1487,236 +1449,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/quinto-non-uccidere-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "cf3150787dd69380"
   },
   {
-   "title": "Alessandro Barbero a Torino: incontro gratuito al Museo del Risorgimento (Prenotazioni dal 2 Dicembre)",
-   "source_id": "guidatorino",
-   "url": "https://www.guidatorino.com/alessandro-barbero-torino-2026-prenotazioni/",
-   "description": "Come sono cambiati gli orari dei pasti, le consuetudini a tavola e il significato sociale del mangiare tra Settecento e Ottocento? A ricostruire questa trasformazione sarà Alessandro Barbero, protagonista di un appuntamento dedicato alla storia dell’alimentazione e dei costumi. Mercoledì 9 dicembre 2026, alle ore 18:00, lo storico torinese terrà la lectio magistralis “Colazione o […]",
-   "category": "musei",
-   "venue": "",
+   "title": "Roberto Bolle and Friends al Teatro Regio di Torino",
+   "source_id": "bobobo",
+   "url": "https://www.bobobo.it/torino/eventi/roberto-bolle-and-friends-al-teatro-regio-di-torino-e7358722",
+   "description": "Torino",
+   "category": "teatro",
+   "venue": "Torino",
    "address": "",
    "lat": null,
    "lon": null,
    "start": "2026-12-02T00:00:00",
-   "end": null,
+   "end": "2026-12-04T00:00:00",
    "all_day": true,
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:17",
-   "id": "7589b97309e3f4ef"
-  },
-  {
-   "title": "Natale a Torino: il programma tra alberi, luci, mercatini, villaggi ed eventi gratuiti",
-   "source_id": "guidatorino",
-   "url": "https://www.guidatorino.com/natale-torino-2026-programma/",
-   "description": "Il Natale è ormai alle porte e le atmosfere delle festività di fine anno iniziano a invadere le vie, le piazze e i palazzi della città. Decorazioni, luci e addobbi segnano l’arrivo di uno dei momenti più magici e attesi dell’anno. Anche Torino si veste di festa per tutto il mese di dicembre, con appuntamenti […]",
-   "category": "eventi",
-   "venue": "",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T00:00:00",
-   "end": null,
-   "all_day": true,
-   "date_confidence": "high",
-   "price": "",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:17",
-   "id": "ec3dc9e31f072233"
-  },
-  {
-   "title": "DOVE ARRIVA LA MISERIA DEL RECUPERO? VIVENDO L'ANARCHIA.",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/dove-arriva-la-miseria-del-recupero-vivendo-lanarchia",
-   "description": "DOVE ARRIVA LA MISERIA DEL RECUPERO? VIVENDO L'ANARCHIA. Campus Luigi Einaudi - Lungo D'ora Siena, 100, Torino (mercoledì, 2 dicembre 04:00) Un momento di discussione per chiedersi collettivamente: fino a che punto l'anarchismo e diventato un innocuo suppellettile da chiacchericcio universitario, buono per riempire qualche riga di curriculum? Per questo, un seminario di livello a cui parteciperanno alcuni baroni random tra cui, in ordine di importanza: uno che pensa il liberalismo si antiautoritario, un compilatore di banalità su foucault, qualche esempio di ordinario arrivismo, un articolista",
-   "category": "conferenze",
-   "venue": "Campus Luigi Einaudi",
-   "address": "Lungo D'ora Siena, 100, Torino",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T04:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/6ded033939ab8d95b091f492212f6a55.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "a67f6fd0b0a0203f"
-  },
-  {
-   "title": "Apertura Porfido",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/apertura-porfido-500",
-   "description": "Apertura Porfido Centro di Documentazione Porfido - Via Tarino 12/c, Torino (mercoledì, 2 dicembre 16:00) Disponibile Fra Dolcino e Margherita. Tra messianesimo egualitario e resistenza Nuova edizione 2026 https://edizionitabor.it/fra-dolcino-e-margherita/ Il Centro di Documentazione Porfido è aperto Martedì, Mercoledì e Sabato dalle 16:00 alle 19:30.",
-   "category": "centri_sociali",
-   "venue": "Centro di Documentazione Porfido",
-   "address": "Via Tarino 12/c, Torino",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T16:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/d0c4824ba55ab356b6e975638c0d09e4.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "1ead0df0c07e9467"
-  },
-  {
-   "title": "AperiQueer di provincia",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/aperiqueer-di-provincia-9",
-   "description": "AperiQueer di provincia Zac! Ivrea - Via dora Baltea 40/b, Ivrea (mercoledì, 2 dicembre 18:00) Tutti i mercoledì di ottobre, dalle 18 allo Zac potrai trovare uno spazio sicuro e queer, dove conoscersi e chiacchierare in maniera informale. AperiQueer è accessibile: non sono necessarie particolari abilità sociali, troverai qualcunə prontə a facilitare le conversazioni. Il drink è offerto.",
-   "category": "centri_sociali",
-   "venue": "Zac! Ivrea",
-   "address": "Via dora Baltea 40/b, Ivrea",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/36d3523d76e0eb766f4aa9ee62428239.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "7c7b61d38aff4104"
-  },
-  {
-   "title": "Il presidio No Tav di San Giuliano compie un anno!",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/il-presidio-no-tav-di-san-giuliano-compie-un-anno",
-   "description": "Il presidio No Tav di San Giuliano compie un anno! Presidio No TAV San Giuliano di Susa - San Giuliano di Susa (mercoledì, 2 dicembre 18:00) Il 2 dicembre 2025 è nato il presidio di San Giuliano nella prima casa espropriata da Telt per fare spazio al Tav. Abbiamo scelto di prenderci spazio, di ridare dignità a queste quattro mura sventrate da Telt e i loro viscidi servitori. Uno spazio liberato, un luogo attraversato da collettivi e individualità, dove scambiare saperi e idee, un luogo dove persone si sono incontrate, riconosciute e hanno cercato di immaginare assieme una valle diversa. È pass",
-   "category": "centri_sociali",
-   "venue": "Presidio No TAV San Giuliano di Susa",
-   "address": "San Giuliano di Susa",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/b027738771854ca6e293f65520819956.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "16946b27050f647d"
-  },
-  {
-   "title": "Ipogeo – Pratiche Filosofiche",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Magazzino sul Po · PRATICHE FILOSOFICHE ∙ PHILOSOPHY FOR COMMUNITY · Altro",
-   "category": "concerti",
-   "venue": "Magazzino sul Po",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Tes. Arci",
-   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/IPOGEO_02_12_26_MAGAZZINO_FORMATO-POST_COLORI1-800x999.png",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "95a5cd3ab74f281f"
-  },
-  {
-   "title": "bellavita libri & fanze",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/bellavita-libri-and-fanze",
-   "description": "bellavita libri & fanze Mezcal Squat - Parco della Certosa Irreale - Collegno (TO) (mercoledì, 2 dicembre 18:00) Non solo cena condivisa! Porta un pezzo della tua collezione (libri e fanze di illustrazione, di graffiti, di fotografia, fumetti – tutto) e condividilo! Potrai presentare brevemente quel che hai portato e per chi vuole ci sarà anche uno spazio adibito agli scambi di fanze e libri. Alcune pubblicazioni possono essere rare, quindi abbi sempre cura nel maneggiarle. Questa è un'iniziativa per consultare materiale stampato e discuterne liberamente, un'occasione per scoprire edizioni che",
-   "category": "centri_sociali",
-   "venue": "Mezcal Squat",
-   "address": "Parco della Certosa Irreale - Collegno (TO)",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/2a67378a0e0df02bc6f547bd8c54f5d3.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "f1f4a9cc0415378e"
-  },
-  {
-   "title": "Assemblea Plenaria Food Not Bombs",
-   "source_id": "gancio_cisti",
-   "url": "https://gancio.cisti.org/event/assemblea-plenaria-food-not-bombs-2",
-   "description": "Assemblea Plenaria Food Not Bombs Manituana - Spazio Occupato Collettivo - Largo Maurizio Vitale 113 (mercoledì, 2 dicembre 18:30) 🥕Food Not Bombs Torino: quando ci vediamo a dicembre! ✊ 👉🏻 mercoledì 2 dicembre dalle 18:30 assemblea plenaria! 🥦 sabato 5 dicembre ci troviamo nei mercati di Piazza Barcellona (h. 13:30) e Foroni (h. 14:00) per la recupera dell'invenduto. Dalle 15 si cucina a Manituana e per le 19 circa si parte per la distribuzione (sotto il Duomo). 🫂 Qualunque aiuto e contributo, anche solo per una breve frazione di tempo, è fondamentale! Non esitare a scriverci su Instagram per",
-   "category": "centri_sociali",
-   "venue": "Manituana",
-   "address": "Spazio Occupato Collettivo - Largo Maurizio Vitale 113",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:30:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://gancio.cisti.org/media/87957dfebc6943e1686b8173c3abfa40.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
-   "id": "851dfe60aab3a9c9"
-  },
-  {
-   "title": "Blockchain Buzz - Blockchain Architecture",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "OGR · WEB3 ∙ TECNOLOGIA ∙ INTELLIGENZA ARTIFICIALE ∙ TALK · Altro",
-   "category": "conferenze",
-   "venue": "OGR",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T18:30:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "11aeb83d50e0a11c"
-  },
-  {
-   "title": "Ogni 2 mercoledì – Club di Disegno",
-   "source_id": "bunker",
-   "url": "https://variantebunker.com/events/club-di-disegno/",
-   "description": " Bunker",
-   "category": "club",
-   "venue": " Bunker",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T19:00:00",
-   "end": "2026-12-02T20:30:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://variantebunker.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-09-09-at-18.09.24-400x400.jpeg",
-   "fetched_at": "2026-12-02T08:21:19",
-   "id": "2c01122a0ad98bc3"
-  },
-  {
-   "title": "Ogni mercoledì – Corso di Canto",
-   "source_id": "bunker",
-   "url": "https://variantebunker.com/events/ogni-mercoledi-corso-di-canto/",
-   "description": " Bunker",
-   "category": "corsi",
-   "venue": " Bunker",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T19:30:00",
-   "end": "2026-12-02T20:15:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://variantebunker.com/wp-content/uploads/2026/09/Screenshot-2026-09-16-alle-20.20.41-400x400.png",
-   "fetched_at": "2026-12-02T08:21:19",
-   "id": "d7798a4a9563963b"
+   "fetched_at": "2026-12-03T13:01:18",
+   "id": "a2c86bff81be5974"
   },
   {
    "title": "Roberto Bolle torna a Torino per un grande Gala di Danza al Teatro Regio",
@@ -1734,46 +1487,8 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/roberto-bolle-friends-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "737abfea2b1c87de"
-  },
-  {
-   "title": "Shame on mic",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Magazzino sul Po · STAND UP COMEDY · Altro",
-   "category": "teatro",
-   "venue": "Magazzino sul Po",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T20:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Tes. Arci",
-   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/2Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "ef752b8c903b4a8b"
-  },
-  {
-   "title": "Max Gazze",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Teatro Colosseo · CANTAUTORATO ∙ POP D'AUTORE ∙ MUSICA LEGGERA ∙ TEATRO MUSICALE · Live music",
-   "category": "concerti",
-   "venue": "Teatro Colosseo",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T20:30:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €60 - €30",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "943f61810ba1500e"
   },
   {
    "title": "Max Gazzè a Torino nel 2026: date e biglietti dei tre concerti al Teatro Colosseo",
@@ -1791,7 +1506,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/04/max-gazze-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "79768ed52155fd49"
   },
   {
@@ -1810,217 +1525,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-15.20.01-400x400.jpeg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "edb5b1564674a297"
   },
   {
-   "title": "JAM ON! IL MERCOLEDI'",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Violeta Parra · JAM SESSION · Live music",
-   "category": "concerti",
-   "venue": "Violeta Parra",
+   "title": "Dicembre 2026: le 15 mostre a Torino da non perdere",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/mostre-torino/",
+   "description": "Tornano a Torino le mostre e gli appuntamenti d’arte nei musei della città anche nel mese di Dicembre 2026. Il capoluogo piemontese vi aspetta anche questo mese con le sue mostre assolutamente da non perdere: tante nuove proposte per un altro grande mese di arte e cultura sotto la Mole.   Dal punto di vista […]",
+   "category": "musei",
+   "venue": "",
    "address": "",
    "lat": null,
    "lon": null,
-   "start": "2026-12-02T21:00:00",
+   "start": "2026-12-03T00:00:00",
    "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "94e50dbcc01bdaf5"
-  },
-  {
-   "title": "JAM SESSION w/ Bobo Blues&Big Harp Blues Soul Funk",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Vinile · BLUES ∙ SOUL ∙ FUNK ∙ JAM SESSION · Live music",
-   "category": "concerti",
-   "venue": "Vinile",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "e20f8661f8489dec"
-  },
-  {
-   "title": "The Spell of Ducks",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Hiroshima Mon Amour · INDIE FOLK ∙ FOLK ∙ CANTAUTORATO ∙ MUSICA DAL VIVO · Live music",
-   "category": "concerti",
-   "venue": "Hiroshima Mon Amour",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €10",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "3681d4115610f18d"
-  },
-  {
-   "title": "Trilogy",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Teatro Gioiello · DANZA CONTEMPORANEA ∙ TEATRO PERFORMANTE ∙ PERFORMANCE ∙ MUSICA DAL VIVO · Altro",
-   "category": "teatro",
-   "venue": "Teatro Gioiello",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €35",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "1a8f0e4c822bf3bf"
-  },
-  {
-   "title": "Giorgio Autieri",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "LAMBìC · CANTAUTORATO ∙ POP D'AUTORE ∙ SWING ∙ BOSSA NOVA · Live music",
-   "category": "concerti",
-   "venue": "LAMBìC",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:30:00",
-   "end": null,
-   "all_day": false,
+   "all_day": true,
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "97ff3ff02927c10f"
-  },
-  {
-   "title": "Nobraino",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Off Topic · INDIE - ROCK · Live music",
-   "category": "concerti",
-   "venue": "Off Topic",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:30:00",
-   "end": "2026-12-02T23:30:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €16",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "04db6e4f59adb8ab"
-  },
-  {
-   "title": "PUTAN CLUB TransgenderFeministIndustrialAvantRockEthnoTechnoSauvagerie – francia/italia",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Blah Blah · AVANT ROCK ∙ INDUSTRIAL ∙ ETHNO TECHNO ∙ ELETTRONICA · Live/Dj set",
-   "category": "concerti",
-   "venue": "Blah Blah",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T21:30:00",
-   "end": "2026-12-02T23:30:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €10",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "1a3eddfe21167b61"
-  },
-  {
-   "title": "Jam Popolare - Jam Session",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Off Topic · JAM SESSION ∙ MUSICA POPOLARE ∙ IMPROVVISAZIONE · Live music",
-   "category": "concerti",
-   "venue": "Off Topic",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T22:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "398965bada0fe483"
-  },
-  {
-   "title": "MACARENA",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "One · LATIN ∙ REGGAETON · Dj set",
-   "category": "club",
-   "venue": "One",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T22:30:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "eca60081429b0f6c"
-  },
-  {
-   "title": "Mercoledì Universitario: Last Minute [BIONIC BLONDE]",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Capodoglio · POP ∙ REGGAETON ∙ ITALO DISCO · Dj set",
-   "category": "club",
-   "venue": "Capodoglio",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T23:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Free entro 00:00",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "fd12c5c8eb6f57e1"
-  },
-  {
-   "title": "INTERNATIONAL",
-   "source_id": "turinhub",
-   "url": "",
-   "description": "Milk · HITS ∙ REGGAETON ∙ DANCE · Dj set",
-   "category": "club",
-   "venue": "Milk",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-02T23:45:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "Reg €15 - Erasmus €10",
-   "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "23a89ac9ec62ea9b"
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "66bd71a07ea6fa98"
   },
   {
    "title": "FREELANCE \"STEELY DAN NIGHT",
@@ -2038,8 +1563,122 @@
    "date_confidence": "high",
    "price": "Tes. Arci + €7",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "8e01ada4e80d91b2"
+  },
+  {
+   "title": "Le 10 cose da fare a Torino questo weekend (4/5/6 Dicembre 2026)",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/eventi-torino-week-end/",
+   "description": "Il primo weekend di dicembre è arrivato e Torino è pronta ad accogliervi con tanti appuntamenti in un clima che diventa sempre più festivo e natalizio. Tra gli eventi in programma tornano il Torino Christmas Village 2026 con pista e mercatino e il Dono del Volontariato, il villaggio solidale con oltre 200 associazioni. Spazio alla […]",
+   "category": "eventi",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "abfdd1aacec34cd3"
+  },
+  {
+   "title": "Mercati di Dicembre a Torino: gli eventi da non perdere tra piante, vintage, Natale, gastronomia…",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/mercati-dicembre-torino-2026/",
+   "description": "Con l’arrivo di dicembre, Torino si arricchisce di appuntamenti dedicati allo shopping, all’artigianato, al verde e alle tradizioni delle feste. I mercati e mercatini di dicembre a Torino diventano occasioni per curiosare tra bancarelle, oggetti vintage, proposte gastronomiche e iniziative legate al Natale. Nelle prossime settimane, la città sabauda ospita diversi appuntamenti dedicati a chi […]",
+   "category": "eventi",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "a82aa5b190a71f44"
+  },
+  {
+   "title": "Natale a Torino: il programma tra alberi, luci, mercatini, villaggi ed eventi gratuiti",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/natale-torino-2026-programma/",
+   "description": "Il Natale è ormai alle porte e le atmosfere delle festività di fine anno iniziano a invadere le vie, le piazze e i palazzi della città. Decorazioni, luci e addobbi segnano l’arrivo di uno dei momenti più magici e attesi dell’anno. Anche Torino si veste di festa per tutto il mese di dicembre, con appuntamenti […]",
+   "category": "eventi",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "c288b8f456d6e864"
+  },
+  {
+   "title": "Sagre di Dicembre 2026 a Torino e in Piemonte: le più belle da non perdere",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/sagre-piemonte-torino/",
+   "description": "Le sagre di Torino e del Piemonte tornano nel mese di Dicembre 2026 per farci compagnia con gustosi piatti della tradizione. Le golose sagre piemontesi saranno protagoniste di questo autunno con una variegata ed eccezionale proposta. In programma tanti appuntamenti gastronomici, sagre, feste popolari e fiere tradizionali in provincia di Torino e in giro per […]",
+   "category": "eventi",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "a94a104fc04ebbae"
+  },
+  {
+   "title": "Nuova occupazione: Colazioni resistenti",
+   "source_id": "gancio_cisti",
+   "url": "https://gancio.cisti.org/event/nuova-occupazione-colazioni-resistenti-1",
+   "description": "Nuova occupazione: Colazioni resistenti Bocciofila Oltre il ponte - V.le Parco Michelotti 21/a (giovedì, 3 dicembre 08:00) https://www.instagram.com/torinocontroilriarmo?fqnt=bHJxcmE3dHptcHo0",
+   "category": "centri_sociali",
+   "venue": "Bocciofila Oltre il ponte",
+   "address": "V.le Parco Michelotti 21/a",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T08:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://gancio.cisti.org/media/17144b6e326117e52fb93b78e7188c54.jpg",
+   "fetched_at": "2026-12-03T13:01:12",
+   "id": "72b1eb24f9095a00"
+  },
+  {
+   "title": "Quinta Risonanza alla GAM di Torino con protagonisti Andrea Gastaldi e Sabrina Mezzaqui",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/quinta-risonanza-gam-torino-2026-2027/",
+   "description": "GAM · Via Magenta, 31 Torino · Mostre",
+   "category": "musei",
+   "venue": "GAM",
+   "address": "Via Magenta, 31 Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T10:00:00",
+   "end": "2027-04-04T00:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/quinta-risonanza-gam-torino-2026-2027-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "f26a8b30363b779e"
   },
   {
    "title": "Apertura CdL Felix",
@@ -2057,8 +1696,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/e10d086fce31ebabfadc09158596c41b.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "946dda3fc5c8794f"
+  },
+  {
+   "title": "ASSEMBLEA CITTADINA",
+   "source_id": "gancio_cisti",
+   "url": "https://gancio.cisti.org/event/assemblea-cittadina-11",
+   "description": "ASSEMBLEA CITTADINA Bocciofila Oltre il ponte - V.le Parco Michelotti 21/a (giovedì, 3 dicembre 18:00) Condividiamo l'invito a partecipare all'ASSEMBLEA CITTADINA chiamata dal coordinamento Torino contro il riarmo: per continuare a confrontarci sulle mobilitazioni contro riarmo e carovita. https://www.instagram.com/torinocontroilriarmo?fqnt=bHJxcmE3dHptcHo0",
+   "category": "centri_sociali",
+   "venue": "Bocciofila Oltre il ponte",
+   "address": "V.le Parco Michelotti 21/a",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T18:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://gancio.cisti.org/media/f718c3dacb22f9f2108de09319d49022.jpg",
+   "fetched_at": "2026-12-03T13:01:12",
+   "id": "6d0f78f6931f7683"
   },
   {
    "title": "Ogni giovedì – Laboratorio di Scrittura Creativa",
@@ -2076,7 +1734,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/03/Screenshot-2026-09-09-alle-16.42.52-400x400.png",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "69d98ddb9fe83e1a"
   },
   {
@@ -2095,7 +1753,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/pani-dal-mondo-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "5e1eaa3574067d7c"
   },
   {
@@ -2114,7 +1772,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "bb2644f7894c3e3a"
   },
   {
@@ -2133,7 +1791,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/10/WhatsApp-Image-2026-10-08-at-15.20.22-400x400.jpeg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "a99cd9ee21cb665e"
   },
   {
@@ -2152,8 +1810,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/09/WhatsApp-Image-2026-09-28-at-17.20.05-400x400.jpeg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "4a98fb6ae25b623c"
+  },
+  {
+   "title": "Smanettiamo!",
+   "source_id": "gancio_cisti",
+   "url": "https://gancio.cisti.org/event/smanettiamo-2",
+   "description": "Smanettiamo! Csoa Gabrio - Via Millio 42, Torino (giovedì, 3 dicembre 18:30) Guerrierx, maghx e ladrx: ma non eravamo partitx da server autogestiti e computer smontati? Si sa: spesso, simboli e immagini celano il vero significato delle cose. A volte, la finzione non si discosta affatto dalla realta', se non per alcuni, superficiali, dettagli. E allora: il dungeon dell'underscore_TO* apre a tutte le creature che credono nell'avventura e nella magia, alla scoperta di mondi e modi nuovi. Per una vita bella, e per la bellavita, nella lotta e nella condivisione, contro ogni sovranx, dragx o non-mor",
+   "category": "centri_sociali",
+   "venue": "Csoa Gabrio",
+   "address": "Via Millio 42, Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-03T18:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://gancio.cisti.org/media/3ea6412c90f799edfac7a9c59d7fa90e.jpg",
+   "fetched_at": "2026-12-03T13:01:12",
+   "id": "2c5666c56d76a572"
   },
   {
    "title": "Startup for Beginners - Nessuna startup è un’isola",
@@ -2171,7 +1848,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "34ebcf2726f3787d"
   },
   {
@@ -2190,7 +1867,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/ffb4cf0a6dad54d6de7d13cd0787d42f.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "e4e8c955715e800f"
   },
   {
@@ -2209,7 +1886,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f258d53a572a4886"
   },
   {
@@ -2228,7 +1905,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/5d223b23f05d2933bee4b972def0f57c.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "0653a9e77769d0cb"
   },
   {
@@ -2247,7 +1924,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1c0503cfd0617ab4"
   },
   {
@@ -2266,7 +1943,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/fausta-fausto-mefisto-bunker-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "6b9fa3a4dfb553b4"
   },
   {
@@ -2285,7 +1962,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5a76852e489d9f1e"
   },
   {
@@ -2304,7 +1981,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/09/coverlg-400x400.jpg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "ce3ebf430168b862"
   },
   {
@@ -2323,7 +2000,7 @@
    "date_confidence": "high",
    "price": "Reg €60 - €30",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "67c978d6dbfc1476"
   },
   {
@@ -2342,7 +2019,7 @@
    "date_confidence": "high",
    "price": "Reg €25,30",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ead4fcf8716c474a"
   },
   {
@@ -2361,7 +2038,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "56fc1992e02b44ec"
   },
   {
@@ -2380,7 +2057,7 @@
    "date_confidence": "high",
    "price": "Reg €11 - Uni €7",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c015e695671a2a9d"
   },
   {
@@ -2399,7 +2076,7 @@
    "date_confidence": "high",
    "price": "Reg €7",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "01fb42ccc59b9885"
   },
   {
@@ -2418,7 +2095,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ec9c2808c37e5377"
   },
   {
@@ -2437,7 +2114,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b4549d25647aa17a"
   },
   {
@@ -2456,7 +2133,7 @@
    "date_confidence": "high",
    "price": "Free entro 00:30",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f5b2b1787af5f4f7"
   },
   {
@@ -2475,7 +2152,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a541cf5d62a2c9cb"
   },
   {
@@ -2494,7 +2171,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5f23f66a70f59983"
   },
   {
@@ -2513,7 +2190,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "4344dd05edd63dde"
   },
   {
@@ -2532,7 +2209,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6c07d730dcc57c24"
   },
   {
@@ -2551,7 +2228,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "495ee5006c08d934"
   },
   {
@@ -2570,7 +2247,7 @@
    "date_confidence": "high",
    "price": "Free (€10 dopo 00:30)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f6cdd75f8afc3bbf"
   },
   {
@@ -2589,7 +2266,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "ca30b75585133cb3"
   },
   {
@@ -2608,7 +2285,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a9b4a562f3d0c749"
   },
   {
@@ -2627,8 +2304,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "8446f3cf21b40222"
+  },
+  {
+   "title": "‘Christmas lights’, Maison Massucco dal 4 al 6 dicembre porta nel Canavese i mercatini di Natale del Nord Europa",
+   "source_id": "torinotoday_eventi",
+   "url": "https://www.torinotoday.it/eventi/castellamonte-maison-massucco-mercatini-natale-nord-europa.html",
+   "description": "Mercatini · Maison Massucco",
+   "category": "eventi",
+   "venue": "Maison Massucco",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T00:00:00",
+   "end": "2026-12-06T00:00:00",
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://citynews-torinotoday.stgy.ovh/~media/horizontal-mid/12594458817202/tavola-e-albero-di-natale.jpg",
+   "fetched_at": "2026-12-03T13:01:05",
+   "id": "8fb4dd26aa21689a"
   },
   {
    "title": "\"Ritorno al Futuro\" in mostra a Torino: pezzi unici e cimeli originali della celebre saga",
@@ -2646,8 +2342,65 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/ritorno-al-futuro-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "4a45e996c51d96fd"
+  },
+  {
+   "title": "Dono del Volontariato 2026 a Torino: il mercatino di Natale tra regali, concerti e solidarietà",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/dono-del-volontariato-torino-2026/",
+   "description": "Piazza Bodoni · Piazza Bodoni Torino · Speciale Natale",
+   "category": "eventi",
+   "venue": "Piazza Bodoni",
+   "address": "Piazza Bodoni Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T10:00:00",
+   "end": "2026-12-06T00:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/dono-del-volontariato-torino-2026-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "2a94692a71b21b9c"
+  },
+  {
+   "title": "Villaggio di Natale 2026 a Torino: la Casa di Babbo Natale, la pista di pattinaggio e il mercatino",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/villaggio-natale-torino-2026/",
+   "description": "Piazza Solferino · Piazza Solferino Torino · Bambini, Divertimento, Gastronomia, Mercatini, Speciale Natale",
+   "category": "eventi",
+   "venue": "Piazza Solferino",
+   "address": "Piazza Solferino Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T12:00:00",
+   "end": "2027-01-06T00:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/villaggio-natale-torino-2026-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "dcb7cbe71306c6c3"
+  },
+  {
+   "title": "MOSSETTO IN FESTA",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Circolo Mossetto · RIQUALIFICAZIONE URBANA ∙ ARCHITETTURA ∙ INCONTRO ∙ COMUNITA' · Altro",
+   "category": "concerti",
+   "venue": "Circolo Mossetto",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T18:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "cecd5976fdd6f2a9"
   },
   {
    "title": "Natale di luce a Torino: 12 installazioni luminose illuminano le Circoscrizioni della città",
@@ -2665,27 +2418,8 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/natale-di-luce-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "2f04732b9ba436cf"
-  },
-  {
-   "title": "Raccontami presenta: in breve una serata di racconti brevi",
-   "source_id": "imbarchino",
-   "url": "https://www.imbarchino.space/events/raccontami-presenta-in-breve-una-serata-di-racconti-brevi",
-   "description": "19:00 - 00:00 Raccontami arriva all’Imbarchino con una missione: intrattenere il pubblico con racconti brevi e comici a tema natalizio. I racconti saranno i vostri, e il pubblico voterà il migliore. A confermare o ribaltare il risultato, un ospite speciale.",
-   "category": "club",
-   "venue": "Imbarchino",
-   "address": "",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-04T18:00:00",
-   "end": "2026-12-04T22:59:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5cc5d428fa16670229430/1794508696580/",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "555998a3196d620e"
   },
   {
    "title": "Svarioni Synthetici",
@@ -2703,8 +2437,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/83e164de7ca8cc9027ac7b9b9097a96d.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "63711baee9a3320a"
+  },
+  {
+   "title": "Raccontami presenta: in breve una serata di racconti brevi",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "19:00 - 00:00 Raccontami arriva all’Imbarchino con una missione: intrattenere il pubblico con racconti brevi e comici a tema natalizio. I racconti saranno i vostri, e il pubblico voterà il migliore. A confermare o ribaltare il risultato, un ospite speciale.",
+   "category": "club",
+   "venue": "Imbarchino",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T19:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Free",
+   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5cc5d428fa16670229430/1794508696580/",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "555998a3196d620e"
   },
   {
    "title": "ASSEMBLEA PUBBLICA NO DATA CENTER LUCENTO",
@@ -2722,8 +2475,46 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/8cdee61986903d1a2fb9383fa13719cc.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "8254cdfe8b80eed8"
+  },
+  {
+   "title": "EASY BIG BAND",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Neruda Cafè · JAZZ ∙ SWING ∙ BIG BAND · Live music",
+   "category": "concerti",
+   "venue": "Neruda Cafè",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T20:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Tes. Arci",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "297e962fbb94dd5e"
+  },
+  {
+   "title": "Max Gazzè",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Teatro Colosseo · CANTAUTORATO ∙ POP ROCK ∙ INDIE POP · Live music",
+   "category": "concerti",
+   "venue": "Teatro Colosseo",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T20:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €60 - €30",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "23b58c522156db2d"
   },
   {
    "title": "Ogni venerdì – Corso di Teatro",
@@ -2741,7 +2532,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/03/teatro-400x400.jpg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "b441bd86070586b8"
   },
   {
@@ -2760,7 +2551,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/lago-dei-cigni-torino-teatro-alfieri-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "24aa0beac2baa024"
   },
   {
@@ -2779,7 +2570,7 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "be201c4e644c1edc"
   },
   {
@@ -2798,7 +2589,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c5abc45f29160432"
   },
   {
@@ -2817,7 +2608,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "aa9ea40772563deb"
   },
   {
@@ -2836,8 +2627,65 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2025/03/notre-dame-paris-torino-2026-2-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a4523ae754d7487a"
+  },
+  {
+   "title": "Popa",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Spazio211 · POP ∙ ITALO DISCO ∙ FUNK ∙ NU-DISCO ∙ CANTAUTORATO · Live music",
+   "category": "concerti",
+   "venue": "Spazio211",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T21:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €14",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "0b5577f6a6b2b555"
+  },
+  {
+   "title": "Precariedy - Stand Up comedy",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Lombroso16 · STAND UP COMEDY · Altro",
+   "category": "teatro",
+   "venue": "Lombroso16",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T21:00:00",
+   "end": "2026-12-04T23:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Sold Out",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "830e8b74b7bd5b39"
+  },
+  {
+   "title": "Rust About",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Jazz club · BLUES ROCK ∙ ROCK'N'ROLL ∙ BLUES ∙ CLASSIC ROCK · Live music",
+   "category": "concerti",
+   "venue": "Jazz club",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T21:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "b651b544189cd6f7"
   },
   {
    "title": "TUM dal vivo: A Nice Noise (Any Other + She’s Analog)",
@@ -2855,7 +2703,7 @@
    "date_confidence": "high",
    "price": "12,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/Artboard-01-749x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "00148606436f5657"
   },
   {
@@ -2874,7 +2722,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "efdce86ecadbcf1d"
   },
   {
@@ -2893,8 +2741,46 @@
    "date_confidence": "high",
    "price": "Reg €13 - Uni €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "29084469fafdd5a1"
+  },
+  {
+   "title": "MaleMale presenta: La Fossa Delle Marianne + Bologna Violenta",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Blah Blah · POST-HARDCORE ∙ POST-ROCK ∙ NOISE ROCK ∙ SPERIMENTALE ∙ HARDCORE · Live music",
+   "category": "concerti",
+   "venue": "Blah Blah",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T21:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €10",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "18a3c5fcc3a35191"
+  },
+  {
+   "title": "The Beggar’s Guess Rock",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Vinile · ROCK ∙ MUSICA DAL VIVO ∙ CONCERTO ∙ CENA & SHOW · Live music",
+   "category": "concerti",
+   "venue": "Vinile",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T21:30:00",
+   "end": "2026-12-04T23:30:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €12",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "b91c83a3a8167b49"
   },
   {
    "title": "BellaVita",
@@ -2912,7 +2798,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "416dc298022feac9"
   },
   {
@@ -2931,7 +2817,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5591da449faffa8b"
   },
   {
@@ -2950,7 +2836,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "daf6c5ee17e3a459"
   },
   {
@@ -2969,7 +2855,7 @@
    "date_confidence": "high",
    "price": "Reg €11,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c3067c647cc44ab8"
   },
   {
@@ -2988,8 +2874,27 @@
    "date_confidence": "high",
    "price": "Free (€5 dopo le 23:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9f02a0b5a6efd6e9"
+  },
+  {
+   "title": "Single Party",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Blackmoon · DANCE ∙ REGGAETON ∙ HITS ∙ COMMERCIAL ∙ POP ∙ URBAN · Dj set",
+   "category": "club",
+   "venue": "Blackmoon",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-04T22:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €15",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "72bbec72b58a4676"
   },
   {
    "title": "BRICH",
@@ -3007,7 +2912,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "3ecd69b67b4f9bb1"
   },
   {
@@ -3026,7 +2931,7 @@
    "date_confidence": "high",
    "price": "Reg €12",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6c8679a27de86016"
   },
   {
@@ -3045,7 +2950,7 @@
    "date_confidence": "high",
    "price": "Online 10€/13€ - Door 15€",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c0a6679980213537"
   },
   {
@@ -3064,7 +2969,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7c10602030f63056"
   },
   {
@@ -3083,7 +2988,7 @@
    "date_confidence": "high",
    "price": "Early €8",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "58d47b3154eda634"
   },
   {
@@ -3102,7 +3007,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "0439d40a49e3c88c"
   },
   {
@@ -3121,7 +3026,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5d653cace19a2763"
   },
   {
@@ -3140,7 +3045,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b11ca01bbf317ec6"
   },
   {
@@ -3159,7 +3064,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9efc86d859a060e8"
   },
   {
@@ -3178,7 +3083,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9078514fd0941fee"
   },
   {
@@ -3197,7 +3102,7 @@
    "date_confidence": "high",
    "price": "Entrata libera",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/4Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "334c4896e0f4bbb4"
   },
   {
@@ -3216,7 +3121,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5111470e987d9a32"
   },
   {
@@ -3235,7 +3140,7 @@
    "date_confidence": "high",
    "price": "W Free - M €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "36b0b81bad0f6809"
   },
   {
@@ -3254,7 +3159,7 @@
    "date_confidence": "high",
    "price": "Reg €10 (Free entro 00:30)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5e2375c9d7520c2e"
   },
   {
@@ -3273,7 +3178,7 @@
    "date_confidence": "high",
    "price": "Reg €20 - Erasmus €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "39312a1af4fd3095"
   },
   {
@@ -3292,8 +3197,27 @@
    "date_confidence": "high",
    "price": "Free (M €10)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "650a5e6830b1518a"
+  },
+  {
+   "title": "Mano a Mano Salsero - Torino",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "NOTORIUS · SALSA ∙ BACHATA ∙ MERENGUE ∙ TIMBA ∙ LATINO · Dj set",
+   "category": "club",
+   "venue": "NOTORIUS",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "Reg €30",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "d5720cbec16b7cc5"
   },
   {
    "title": "Pineapple Troopers+",
@@ -3311,7 +3235,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5eeede59e0aac536"
   },
   {
@@ -3330,8 +3254,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/c82dd9e838a278b07f51c43796bc3c2c.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "a64e1a3d30561019"
+  },
+  {
+   "title": "Apertura Porfido",
+   "source_id": "gancio_cisti",
+   "url": "https://gancio.cisti.org/event/apertura-porfido-501",
+   "description": "Apertura Porfido Centro di Documentazione Porfido - Via Tarino 12/c, Torino (sabato, 5 dicembre 16:00) Disponibile la nuova bandiera contro il 41bis Il Centro di Documentazione Porfido è aperto Martedì, Mercoledì e Sabato dalle 16:00 alle 19:30.",
+   "category": "centri_sociali",
+   "venue": "Centro di Documentazione Porfido",
+   "address": "Via Tarino 12/c, Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T16:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://gancio.cisti.org/media/d4c5a466353a7f1910f88d7ffe675ec4.jpg",
+   "fetched_at": "2026-12-03T13:01:12",
+   "id": "4e408cdbca8d3be4"
   },
   {
    "title": "Sølk",
@@ -3349,8 +3292,27 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "d62fb438ab1e8155"
+  },
+  {
+   "title": "TABLAO D’AUTORE \\\\ Rafaela Carrasco I Jesus Torres | Gema Caballero",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Vinile · FLAMENCO ∙ DANZA ∙ WORLD MUSIC ∙ TEATRO ∙ MUSICA DAL VIVO · Live music",
+   "category": "concerti",
+   "venue": "Vinile",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T18:30:00",
+   "end": "2026-12-05T23:30:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €27",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "05776065e1bc5548"
   },
   {
    "title": "POLENTATA DI NATALE",
@@ -3368,27 +3330,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/2237e215fdcaedcfda84160a6d789028.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "f20edd58a3071ca7"
   },
   {
-   "title": "SorellArse presenta: Alien Superstars",
-   "source_id": "imbarchino",
-   "url": "https://www.imbarchino.space/events/sorellarse-presenta-alien-superstars",
-   "description": "21:00 - 01:00 Le SorellArse portano all’Imbarchino una space opera drag: superstar aliene fuggono da un premio che, in cambio dell’eternità, le trasformerebbe in statue. Trovano rifugio tra popstar cadute in disgrazia, e lì attendono una profezia. Dopo lo spettacolo, karaoke stonato fino a notte.",
-   "category": "eventi",
-   "venue": "Imbarchino",
+   "title": "Soweto Gospel Choir",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Teatro Colosseo · GOSPEL ∙ WORLD MUSIC ∙ SOUL ∙ SPIRITUAL · Live music",
+   "category": "concerti",
+   "venue": "Teatro Colosseo",
    "address": "",
    "lat": null,
    "lon": null,
-   "start": "2026-12-05T20:00:00",
-   "end": "2026-12-06T00:00:00",
+   "start": "2026-12-05T20:30:00",
+   "end": null,
    "all_day": false,
    "date_confidence": "high",
-   "price": "",
-   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5ce4ac1213e77e1acf7f5/1794494221129/",
-   "fetched_at": "2026-12-02T08:21:23",
-   "id": "811804404348be3b"
+   "price": "Reg €35",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "1eb791713a82476c"
   },
   {
    "title": "Elio Gabalo – “L’Avversario” release party",
@@ -3406,8 +3368,46 @@
    "date_confidence": "high",
    "price": "10,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/5Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "ee108236c0720046"
+  },
+  {
+   "title": "Post Rock Night: HUBRIS (Svi) + DERIVE IN ME (Fr)",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Blah Blah · POST-ROCK ∙ POST-METAL ∙ PROGRESSIVE ∙ ELETTRONICA ∙ STRUMENTALE · Live music",
+   "category": "concerti",
+   "venue": "Blah Blah",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T21:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €13",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "6146d3fb5e1dabc2"
+  },
+  {
+   "title": "SorellArse presenta: Alien Superstars",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "21:00 - 01:00 Le SorellArse portano all’Imbarchino una space opera drag: superstar aliene fuggono da un premio che, in cambio dell’eternità, le trasformerebbe in statue. Trovano rifugio tra popstar cadute in disgrazia, e lì attendono una profezia. Dopo lo spettacolo, karaoke stonato fino a notte.",
+   "category": "club",
+   "venue": "Imbarchino",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T21:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Free",
+   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5ce4ac1213e77e1acf7f5/1794494221129/",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "811804404348be3b"
   },
   {
    "title": "irossa Live",
@@ -3425,7 +3425,7 @@
    "date_confidence": "high",
    "price": "Sold out",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ec836372f2e85e46"
   },
   {
@@ -3444,8 +3444,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "3de288d5d1932d20"
+  },
+  {
+   "title": "MOSSETTO IN FESTA - JAM Special",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Circolo Mossetto · JAM SESSION · Live music",
+   "category": "concerti",
+   "venue": "Circolo Mossetto",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T21:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Tes. Aics",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "cb174ee5ec7cf4a5"
   },
   {
    "title": "Non posso ho bocce stasera",
@@ -3463,8 +3482,27 @@
    "date_confidence": "high",
    "price": "Tes. Arci + €5",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "323a6edfee3a73ef"
+  },
+  {
+   "title": "Sergio Sgrilli in \"A ruota libera\"",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Teatro Q77 Vertigo · STAND-UP COMEDY ∙ CABARET ∙ TEATRO COMICO ∙ CANTAUTORATO ∙ BLUES · Live music",
+   "category": "concerti",
+   "venue": "Teatro Q77 Vertigo",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T21:30:00",
+   "end": "2026-12-05T23:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Reg €16",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "0805c2f23546c95d"
   },
   {
    "title": "BUON COMPLEANNO EL PASO!",
@@ -3482,7 +3520,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/6a51be44d09ae86aac37bbcf53bea481.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "a03be8338620850e"
   },
   {
@@ -3501,7 +3539,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7f21aa2fa1585322"
   },
   {
@@ -3520,8 +3558,27 @@
    "date_confidence": "high",
    "price": "Early €10 (€15 door)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "37bb0006a3c568d0"
+  },
+  {
+   "title": "Tuxedo Reunion - Last Night Like This",
+   "source_id": "turinhub",
+   "url": "",
+   "description": "Ziggy Club · DARKWAVE ∙ POST-PUNK ∙ SYNTH-POP ∙ COLDWAVE ∙ GOTH · Live music",
+   "category": "concerti",
+   "venue": "Ziggy Club",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-05T22:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Tes. Arci + €10 (€5 x Uni)",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:15",
+   "id": "37977cd762f0b488"
   },
   {
    "title": "PARTI A 90",
@@ -3539,7 +3596,7 @@
    "date_confidence": "high",
    "price": "Reg €11,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "8ba2f58c02fe25e3"
   },
   {
@@ -3558,7 +3615,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c6d84a9ebc686ace"
   },
   {
@@ -3577,7 +3634,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "d8c2b9cfc1404fa5"
   },
   {
@@ -3596,7 +3653,7 @@
    "date_confidence": "high",
    "price": "Early €10 (W Free entro l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5b534712fbf2b140"
   },
   {
@@ -3615,7 +3672,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "432bd7d08d8263bc"
   },
   {
@@ -3634,7 +3691,7 @@
    "date_confidence": "high",
    "price": "Reg €5 (€10 dopo l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "aee7f602c8828010"
   },
   {
@@ -3653,7 +3710,7 @@
    "date_confidence": "high",
    "price": "5,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/post1-800x999.jpeg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "50ea0abdc8402d30"
   },
   {
@@ -3672,7 +3729,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci + €5",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f4a0134e97aacfe9"
   },
   {
@@ -3691,7 +3748,7 @@
    "date_confidence": "high",
    "price": "W €10 - M €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b9f426f366d14470"
   },
   {
@@ -3710,7 +3767,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "784bfc4be9d86bf6"
   },
   {
@@ -3729,7 +3786,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "3ec5487cbf7c352e"
   },
   {
@@ -3748,7 +3805,7 @@
    "date_confidence": "high",
    "price": "Early €10 (W Free)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "2b760d847878004c"
   },
   {
@@ -3767,7 +3824,7 @@
    "date_confidence": "high",
    "price": "Reg €15 - Erasmus €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1cfd206a1ffda797"
   },
   {
@@ -3786,7 +3843,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "495664b94bd9d751"
   },
   {
@@ -3805,7 +3862,7 @@
    "date_confidence": "high",
    "price": "Reg €10 (W Free - M €20)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "744a98d0d80de615"
   },
   {
@@ -3824,7 +3881,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "b7e182359db68ca6"
   },
   {
@@ -3843,7 +3900,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "adbd1b19e815dcec"
   },
   {
@@ -3862,7 +3919,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/musei-gratis-torino-domenica-6-dicembre-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "0cd5c78dab88c83e"
   },
   {
@@ -3881,7 +3938,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/torino-trolley-festival-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "89814eab75ba2e48"
   },
   {
@@ -3900,8 +3957,46 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://gancio.cisti.org/media/427c1a8e967e0cda3a48f0c572c821e2.jpg",
-   "fetched_at": "2026-12-02T08:21:20",
+   "fetched_at": "2026-12-03T13:01:12",
    "id": "5bbc80d6bbe0515c"
+  },
+  {
+   "title": "San Salvario Emporium: torna a Torino il market dell'artigianato creativo",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/san-salvario-emporium-torino-dicembre-2026/",
+   "description": "Piazza Madama Cristina · Piazza Madama Cristina Torino · Mercatini, Moda & Shopping, Speciale Natale",
+   "category": "eventi",
+   "venue": "Piazza Madama Cristina",
+   "address": "Piazza Madama Cristina Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-06T11:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/san-salvario-emporium-torino-dicembre-2026-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "cec3e012cefc8871"
+  },
+  {
+   "title": "IMMACOLATA TRANSIZIONE",
+   "source_id": "gancio_cisti",
+   "url": "https://gancio.cisti.org/event/immacolata-transizione",
+   "description": "IMMACOLATA TRANSIZIONE Manituana - Laboratorio Culturale Autogestito - Largo Maurizio Vitale 113, Torino (domenica, 6 dicembre 15:00) IMMACOLATA TRANSIZIONE Ame-n La cassa trans ha sempre bisogno di una mano! E quale modo migliore se non passare una domenica nel nostro spazio sociale del cuore? 🏳️‍⚧️⚧️ H.15 Lab di stampe ad offerta libera. Ognunə potrà creare la sua stampa su t-shirt, maglie o toppe. Porta i tuoi capi da personalizzare, se vuoi. Ti forniamo noi i materiali! H.18 Lotteria dellɜ amɜ. Compra un biglietto e vinci succosi premi Dalle H.20 live rap transss @enbivy, performance @brig",
+   "category": "concerti",
+   "venue": "Manituana",
+   "address": "Laboratorio Culturale Autogestito - Largo Maurizio Vitale 113, Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-06T15:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://gancio.cisti.org/media/4d211f40c3d3aabd5cfb3542dec6a93a.jpg",
+   "fetched_at": "2026-12-03T13:01:12",
+   "id": "17b00334171c6e7c"
   },
   {
    "title": "Better Days",
@@ -3919,7 +4014,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5cf1b485fca66bf1cd2e4/1794494464036/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "ff9355113182c275"
   },
   {
@@ -3938,7 +4033,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "cb51ff14c9d7259e"
   },
   {
@@ -3957,7 +4052,7 @@
    "date_confidence": "high",
    "price": "Entrata libera",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/6Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "48d268b0eb899fb3"
   },
   {
@@ -3976,7 +4071,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "94d5f161a52afa4b"
   },
   {
@@ -3995,7 +4090,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "db5f6abb49393ef2"
   },
   {
@@ -4014,7 +4109,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7d3d5b20f2ad1df9"
   },
   {
@@ -4033,7 +4128,7 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "e44fceeb4c50fcbe"
   },
   {
@@ -4052,7 +4147,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €8 (Free in lista)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9a5159af47d98790"
   },
   {
@@ -4071,7 +4166,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/christmas-carol-musical-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "072303ca545b1918"
   },
   {
@@ -4090,7 +4185,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/03/WhatsApp-Image-2026-09-09-at-12.26.53-400x400.jpeg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "a424a50fd85d44ee"
   },
   {
@@ -4109,7 +4204,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/04/maccio-capatonda-torino-2026-spettacolo-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "66ea7347f07559cc"
   },
   {
@@ -4128,7 +4223,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "d651201a26859587"
   },
   {
@@ -4147,7 +4242,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7de457567267dcca"
   },
   {
@@ -4166,7 +4261,7 @@
    "date_confidence": "high",
    "price": "da €160",
    "image": "https://images.xceed.me/events/banners/15-years-of-gunz-for-hire-italy-torino-xceed-square-c700.jpg?w=1920&h=1080&ar=16:9&fm=auto",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:10",
    "id": "f8164f1a97825c45"
   },
   {
@@ -4185,7 +4280,7 @@
    "date_confidence": "high",
    "price": "Reg €35",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "da5109eeb4d01f8f"
   },
   {
@@ -4204,7 +4299,7 @@
    "date_confidence": "high",
    "price": "Free entro l'01:00",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "fed8146fe8835572"
   },
   {
@@ -4223,7 +4318,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c76ee34afb87a9e6"
   },
   {
@@ -4242,7 +4337,7 @@
    "date_confidence": "high",
    "price": "da €15",
    "image": "https://images.xceed.me/events/banners/natte-visstick-round-2-for-over-party-1-torino-xceed-square-bf0f.jpg?w=1920&h=1080&ar=16:9&fm=auto",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:10",
    "id": "a8f0a54d4e1fd9f7"
   },
   {
@@ -4261,7 +4356,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a7ffff19fea0bfe0"
   },
   {
@@ -4280,7 +4375,7 @@
    "date_confidence": "high",
    "price": "Reg €10 (Free in lista)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "878012520331cb74"
   },
   {
@@ -4299,7 +4394,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "03ed9db8ce97d7e3"
   },
   {
@@ -4318,7 +4413,7 @@
    "date_confidence": "high",
    "price": "Reg €10 door",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "10749b8983ee38ad"
   },
   {
@@ -4337,7 +4432,7 @@
    "date_confidence": "high",
    "price": "Early €12 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "307bf5dda628c713"
   },
   {
@@ -4356,7 +4451,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "64f6d755c1c37601"
   },
   {
@@ -4375,7 +4470,7 @@
    "date_confidence": "high",
    "price": "W €10 - M €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c3a2c914cfb7c1a0"
   },
   {
@@ -4394,7 +4489,7 @@
    "date_confidence": "high",
    "price": "Early €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "13666332cdf82961"
   },
   {
@@ -4413,7 +4508,7 @@
    "date_confidence": "high",
    "price": "W Free - M €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "76ef48741c7d5170"
   },
   {
@@ -4432,7 +4527,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://citynews-torinotoday.stgy.ovh/~media/horizontal-mid/3806170437631/cover_torino.jpg",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "5806d1dad95a3dfb"
   },
   {
@@ -4451,7 +4546,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/boschetto-natale-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "340457871c3bc91b"
   },
   {
@@ -4470,8 +4565,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/presepe-luzzati-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "cfee63d2b716dc6b"
+  },
+  {
+   "title": "Il Villaggio di Babbo Natale in piazza Solferino: le casette di legno, i mercatini e la pista di pattinaggio",
+   "source_id": "torinotoday_eventi",
+   "url": "https://www.torinotoday.it/eventi/villaggio-babbo-natale-2026-casette-mercatini-pista-pattinaggio.html",
+   "description": "",
+   "category": "eventi",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-08T00:00:00",
+   "end": null,
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:05",
+   "id": "dd10ea8f82dbaadc"
   },
   {
    "title": "Immaginaria: a Venaria Reale un Natale tra arte, cultura, luci e solidarietà",
@@ -4489,7 +4603,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:16",
+   "fetched_at": "2026-12-03T13:01:05",
    "id": "32c0c506c2a1c967"
   },
   {
@@ -4508,27 +4622,8 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/albero-natale-palazzo-civico-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "eed88b1b150f8783"
-  },
-  {
-   "title": "Villaggio di Natale 2026 a Torino: la Casa di Babbo Natale, la pista di pattinaggio e il mercatino",
-   "source_id": "guidatorino_eventi_html",
-   "url": "https://www.guidatorino.com/eventi-torino/villaggio-natale-torino-2026/",
-   "description": "Piazza Solferino · Piazza Solferino Torino · Bambini, Divertimento, Gastronomia, Mercatini, Speciale Natale",
-   "category": "eventi",
-   "venue": "Piazza Solferino",
-   "address": "Piazza Solferino Torino",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-08T12:00:00",
-   "end": "2027-01-06T00:00:00",
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "",
-   "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/villaggio-natale-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
-   "id": "5dc25607d160d0de"
   },
   {
    "title": "Ogni martedì – Corso di Djing",
@@ -4546,7 +4641,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/03/DF_-142-400x400.jpg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "022049dffab14c52"
   },
   {
@@ -4565,7 +4660,7 @@
    "date_confidence": "high",
    "price": "Entrata libera",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/8Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "88af381fa2226154"
   },
   {
@@ -4584,8 +4679,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/01/valentina-persia-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "620b4d659a890a7e"
+  },
+  {
+   "title": "Torna il Festival del Classico a Torino con Alberto Angela, Luca Mercalli, Christian Greco...",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/festival-classico-2026-torino/",
+   "description": "Torino · Torino Torino · Cultura, Incontri, Teatro",
+   "category": "teatro",
+   "venue": "Torino",
+   "address": "Torino Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-09T00:00:00",
+   "end": "2026-12-13T00:00:00",
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/12/festival-classico-2026-torino-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "83d77aa1329cab66"
   },
   {
    "title": "Alessandro Barbero a Torino per una lectio magistralis gratuita al Museo del Risorgimento",
@@ -4603,8 +4717,46 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/alessandro-barbero-torino-dicembre-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "4481e100aa22821e"
+  },
+  {
+   "title": "Alessandro Barbero a Torino: incontro gratuito al Museo del Risorgimento (Prenotazioni dal 2 Dicembre)",
+   "source_id": "guidatorino",
+   "url": "https://www.guidatorino.com/alessandro-barbero-torino-2026-prenotazioni/",
+   "description": "Come sono cambiati gli orari dei pasti, le consuetudini a tavola e il significato sociale del mangiare tra Settecento e Ottocento? A ricostruire questa trasformazione sarà Alessandro Barbero, protagonista di un appuntamento dedicato alla storia dell’alimentazione e dei costumi. Mercoledì 9 dicembre 2026, alle ore 18:00, lo storico torinese terrà la lectio magistralis “Colazione o […]",
+   "category": "musei",
+   "venue": "",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-09T18:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:06",
+   "id": "babd592289afefa9"
+  },
+  {
+   "title": "Ogni 2 mercoledì – Club di Disegno",
+   "source_id": "bunker",
+   "url": "https://variantebunker.com/events/club-di-disegno/",
+   "description": " Bunker",
+   "category": "club",
+   "venue": " Bunker",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-09T19:00:00",
+   "end": "2026-12-09T20:30:00",
+   "all_day": false,
+   "date_confidence": "low",
+   "price": "",
+   "image": "https://variantebunker.com/wp-content/uploads/2026/04/WhatsApp-Image-2026-09-09-at-18.09.24-400x400.jpeg",
+   "fetched_at": "2026-12-03T13:01:09",
+   "id": "7ea5a6c279cb96ea"
   },
   {
    "title": "Flusso Libero Jam",
@@ -4622,8 +4774,27 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "fa3d38e03f98a58d"
+  },
+  {
+   "title": "Ogni mercoledì – Corso di Canto",
+   "source_id": "bunker",
+   "url": "https://variantebunker.com/events/ogni-mercoledi-corso-di-canto/",
+   "description": " Bunker",
+   "category": "corsi",
+   "venue": " Bunker",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-09T19:30:00",
+   "end": "2026-12-09T20:15:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://variantebunker.com/wp-content/uploads/2026/09/Screenshot-2026-09-16-alle-20.20.41-400x400.png",
+   "fetched_at": "2026-12-03T13:01:09",
+   "id": "b62ad9b25789d6b5"
   },
   {
    "title": "Cesare Cremonini torna a Torino nel 2026 con due nuove date all'Inalpi Arena",
@@ -4641,7 +4812,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/cesare-cremonini-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7373743c19a11b97"
   },
   {
@@ -4660,7 +4831,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/alberto-angela-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "07b5048069c1b082"
   },
   {
@@ -4679,8 +4850,27 @@
    "date_confidence": "high",
    "price": "15,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/9DicembreDicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "19c0a791f87a15c7"
+  },
+  {
+   "title": "Il Tokyo Ballet per la prima volta al Regio: sei spettacoli in tre giorni",
+   "source_id": "torinotoday_eventi",
+   "url": "https://www.torinotoday.it/eventi/teatro/esordio-tokyo-ballet-regio-2026-danza-giappone.html",
+   "description": "Teatro Regio",
+   "category": "eventi",
+   "venue": "Teatro Regio",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-10T00:00:00",
+   "end": "2026-12-13T00:00:00",
+   "all_day": true,
+   "date_confidence": "high",
+   "price": "",
+   "image": "",
+   "fetched_at": "2026-12-03T13:01:05",
+   "id": "39a466a7f9b16dc6"
   },
   {
    "title": "Fuoristagione: documentari d’autrice da incontrare sul fiume",
@@ -4698,8 +4888,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d00c426b306d601f9292/1794494674993/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "f3135ab389b0e4a7"
+  },
+  {
+   "title": "Il prestigioso Tokyo Ballet debutta sul palcoscenico del Teatro Regio",
+   "source_id": "guidatorino_eventi_html",
+   "url": "https://www.guidatorino.com/eventi-torino/tokyo-ballet-teatro-regio-torino-2026/",
+   "description": "Teatro Regio · Piazza Castello 215 Torino · Teatro",
+   "category": "teatro",
+   "venue": "Teatro Regio",
+   "address": "Piazza Castello 215 Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-10T20:00:00",
+   "end": "2026-12-13T00:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/tokyo-ballet-teatro-regio-torino-2026-226x143.jpg",
+   "fetched_at": "2026-12-03T13:01:07",
+   "id": "5b5a764c46e61e8d"
   },
   {
    "title": "SIRLENE – Open act: Maura Colella",
@@ -4717,7 +4926,7 @@
    "date_confidence": "high",
    "price": "8,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/10Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "2d57d5d99bdea135"
   },
   {
@@ -4736,7 +4945,7 @@
    "date_confidence": "high",
    "price": "Free (€10 dopo 00:30)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "badbabcbd80a6936"
   },
   {
@@ -4755,7 +4964,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/biblioteca-centrale-valentino-torino-apertura-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "20ce86d19d003c3c"
   },
   {
@@ -4774,7 +4983,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/frankenstein-reborn-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7e29953638949ded"
   },
   {
@@ -4793,7 +5002,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2025/03/katia-follesa-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "81289d736b720b77"
   },
   {
@@ -4812,7 +5021,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d0e05e88027ab3294173/1794511287222/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "af6612bd22ac0d0f"
   },
   {
@@ -4831,7 +5040,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "e485f7536ff91ff9"
   },
   {
@@ -4850,7 +5059,7 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "0674b7c821d75919"
   },
   {
@@ -4869,7 +5078,7 @@
    "date_confidence": "high",
    "price": "11,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/11DicembreDicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "ffbba894a6a13ac8"
   },
   {
@@ -4888,7 +5097,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "dd4464685bd7f3f1"
   },
   {
@@ -4907,7 +5116,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "0175b2bba5a56c4a"
   },
   {
@@ -4926,7 +5135,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1a9cf3b6f6c16797"
   },
   {
@@ -4945,7 +5154,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "271ca58673c8ca20"
   },
   {
@@ -4964,7 +5173,7 @@
    "date_confidence": "high",
    "price": "Reg €10 door",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "19953a43b307c50d"
   },
   {
@@ -4983,11 +5192,11 @@
    "date_confidence": "high",
    "price": "Reg €5 (€10 dopo l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "602c2754db84fa4c"
   },
   {
-   "title": "NEVER NEVER + Shades",
+   "title": "Shades",
    "source_id": "magazzinosulpo",
    "url": "https://www.magazzinosulpo.com/eventi/never-shades/",
    "description": "11 Dicembre ore 23.30",
@@ -5001,9 +5210,9 @@
    "all_day": false,
    "date_confidence": "high",
    "price": "Entrata libera",
-   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/11/11Dicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
-   "id": "211d9b6415b3e100"
+   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/11Dicembre_post1-800x999.jpg",
+   "fetched_at": "2026-12-03T13:01:22",
+   "id": "bc68f5ca56388ed8"
   },
   {
    "title": "Super Classico",
@@ -5021,7 +5230,7 @@
    "date_confidence": "high",
    "price": "Reg €8 (Free in lista)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "826e691cbddc7830"
   },
   {
@@ -5040,7 +5249,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/be-comics-be-games-be-xmas-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "01f5a78b7f5f5864"
   },
   {
@@ -5059,7 +5268,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/botanical-groove-torino-natale-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "5c6391e958f31735"
   },
   {
@@ -5078,7 +5287,7 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "4fbec696c5268372"
   },
   {
@@ -5097,7 +5306,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6b006c0f6f96e563939d4c01/1795189920327/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "b70478f3a6ab296d"
   },
   {
@@ -5116,7 +5325,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/sergio-rubini-torino-fratelli-de-filippo-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "98aba97f96188713"
   },
   {
@@ -5135,7 +5344,7 @@
    "date_confidence": "high",
    "price": "10,00 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/IG-POST-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "5794abfbe3e4c315"
   },
   {
@@ -5154,7 +5363,7 @@
    "date_confidence": "high",
    "price": "Reg €8",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f91e0b57e0fc7b3d"
   },
   {
@@ -5173,7 +5382,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "03e59f6609fd51c1"
   },
   {
@@ -5192,7 +5401,7 @@
    "date_confidence": "high",
    "price": "Reg €5 (€10 dopo l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "dbc7b637974a202a"
   },
   {
@@ -5211,7 +5420,7 @@
    "date_confidence": "high",
    "price": "da €5",
    "image": "https://images.xceed.me/events/banners/ellen-allien-bpitch-control-de-madwoman-bpitch-control-swe-at-q35-warehouse-torino-xceed-square-debb.png?w=1920&h=1080&ar=16:9&fm=auto",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:10",
    "id": "9a604502d083c140"
   },
   {
@@ -5230,7 +5439,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ed84d57d4bb43635"
   },
   {
@@ -5249,7 +5458,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ffeead9c84f13b35"
   },
   {
@@ -5268,7 +5477,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €20 - Uni €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c4dc2fa00a0c5292"
   },
   {
@@ -5287,7 +5496,7 @@
    "date_confidence": "high",
    "price": "Reg €8",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "5c389d4b4defa341"
   },
   {
@@ -5306,7 +5515,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "14852e4662293c74"
   },
   {
@@ -5325,8 +5534,27 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "35784a8b4aedee74"
+  },
+  {
+   "title": "Klub Bitcherin",
+   "source_id": "magazzinosulpo",
+   "url": "https://www.magazzinosulpo.com/eventi/klub-bitcherin/",
+   "description": "12 Dicembre ore 23.30",
+   "category": "concerti",
+   "venue": "Magazzino sul Po",
+   "address": "Murazzi del Po Armando Rossi 18/A, Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-12T23:30:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "7,00 €",
+   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/12/post3-800x999.png",
+   "fetched_at": "2026-12-03T13:01:22",
+   "id": "9b2c732e33196b5d"
   },
   {
    "title": "LA PLACITA",
@@ -5344,7 +5572,7 @@
    "date_confidence": "high",
    "price": "W €15 - M €20 dopo l'01:00",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "14348a9839e27c58"
   },
   {
@@ -5363,7 +5591,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "914c2874c2616846"
   },
   {
@@ -5382,7 +5610,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/raduno-babbi-natale-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f38b95a670c181bd"
   },
   {
@@ -5401,7 +5629,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6b006cafa36ef83921007159/1795709207636/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "aac19ee51571135b"
   },
   {
@@ -5420,7 +5648,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a9bf71b30a6a5239"
   },
   {
@@ -5439,7 +5667,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d1c012fae11fc6d62ebb/1794495109286/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "832d58cb3e0c71f1"
   },
   {
@@ -5458,7 +5686,7 @@
    "date_confidence": "high",
    "price": "11,10 €",
    "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/13DicembreDicembre_post-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
+   "fetched_at": "2026-12-03T13:01:22",
    "id": "f333aa58b950c02e"
   },
   {
@@ -5477,7 +5705,7 @@
    "date_confidence": "high",
    "price": "Up to you",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "3f4b751a844bc585"
   },
   {
@@ -5496,7 +5724,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d29b12fae11fc6d6467d/1794495285975/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "1f8c54797a4c0902"
   },
   {
@@ -5515,7 +5743,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c7a00f4dcfa5d0d2"
   },
   {
@@ -5534,7 +5762,7 @@
    "date_confidence": "high",
    "price": "Uni €10 - Erasmus Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9902c95046192546"
   },
   {
@@ -5553,7 +5781,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/gospel-night-with-florida-inspirational-singers-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "fe5ea805bdc140d3"
   },
   {
@@ -5572,8 +5800,27 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/anna-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "5e36a670530b386d"
+  },
+  {
+   "title": "Centro Clinico Lume presenta: tutto quello che avreste voluto sapere sulla psicoterapia",
+   "source_id": "imbarchino",
+   "url": "https://www.imbarchino.space/events/centro-clinico-lume-presenta-tutto-quello-che-avreste-voluto-sapere-sulla-psicoterapia",
+   "description": "19:00 - 21:00 Centro Clinico Lume porta all’Imbarchino un dibattito sulla psicoterapia: perché parlare con qualcunə dovrebbe aiutarci a stare meglio? Questa e altre domande verranno esplorate durante l’incontro, senza tecnicismi o giudizio, e con un po’ di sana ironia. Porta le tue domande, anche quelle più scomode.",
+   "category": "conferenze",
+   "venue": "Imbarchino",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-16T18:00:00",
+   "end": "2026-12-16T20:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6b1143f7f1c1aa2cf651cbc1/1796293762719/",
+   "fetched_at": "2026-12-03T13:01:17",
+   "id": "4459058a6bf66dc4"
   },
   {
    "title": "JAM ON! IL MERCOLEDI'",
@@ -5591,8 +5838,27 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9dbcde4e566630c0"
+  },
+  {
+   "title": "Shame on mic",
+   "source_id": "magazzinosulpo",
+   "url": "https://www.magazzinosulpo.com/eventi/shame-on-mic-2/",
+   "description": "16 Dicembre ore 21.00",
+   "category": "concerti",
+   "venue": "Magazzino sul Po",
+   "address": "Murazzi del Po Armando Rossi 18/A, Torino",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-16T21:00:00",
+   "end": null,
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "Entrata libera",
+   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2026/12/16Dicembre_post-800x999.png",
+   "fetched_at": "2026-12-03T13:01:22",
+   "id": "452693aecff5faca"
   },
   {
    "title": "Mercoledì Universitario: Xmas Party",
@@ -5610,7 +5876,7 @@
    "date_confidence": "high",
    "price": "Free entro 00:00",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "9949e433327118ab"
   },
   {
@@ -5629,7 +5895,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/winx-club-musical-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "1ecb71d5c0a913f9"
   },
   {
@@ -5648,7 +5914,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/t-rex-mostra-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "05fb312d750bf7cb"
   },
   {
@@ -5667,7 +5933,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "bcf1b6a0abe766a0"
   },
   {
@@ -5686,27 +5952,8 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1c7d9052d1b6290a"
-  },
-  {
-   "title": "Filippo Dallinferno + Marxos x Sberdia Release",
-   "source_id": "magazzinosulpo",
-   "url": "https://www.magazzinosulpo.com/eventi/filippo-dallinferno/",
-   "description": "17 Dicembre ore 21.00",
-   "category": "concerti",
-   "venue": "Magazzino sul Po",
-   "address": "Murazzi del Po Armando Rossi 18/A, Torino",
-   "lat": null,
-   "lon": null,
-   "start": "2026-12-17T21:00:00",
-   "end": null,
-   "all_day": false,
-   "date_confidence": "high",
-   "price": "8,00 €",
-   "image": "https://www.magazzinosulpo.com/wp-content/uploads/2025/12/IMG-20261130-WA0004-800x999.jpg",
-   "fetched_at": "2026-12-02T08:21:26",
-   "id": "7b3e20b5209fa735"
   },
   {
    "title": "PULP!",
@@ -5724,7 +5971,7 @@
    "date_confidence": "high",
    "price": "Free (€10 dopo 00:30)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6c02132b440c240d"
   },
   {
@@ -5743,7 +5990,7 @@
    "date_confidence": "high",
    "price": "Sold out",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a94659afd16fabd7"
   },
   {
@@ -5762,7 +6009,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/neri-marcore-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "3a0cc54a4effc4ef"
   },
   {
@@ -5781,7 +6028,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d344b170a82ba292431a/1794495525621/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "e15b479cb1e28e00"
   },
   {
@@ -5800,7 +6047,7 @@
    "date_confidence": "high",
    "price": "Reg €12,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "d86bb6c23bb7cab6"
   },
   {
@@ -5819,7 +6066,7 @@
    "date_confidence": "high",
    "price": "Reg €16",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f4a50395d52077c6"
   },
   {
@@ -5838,7 +6085,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15 - Uni €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "4ab3603820e9150b"
   },
   {
@@ -5857,7 +6104,7 @@
    "date_confidence": "high",
    "price": "Early €15 - Reg €20 (W Free entro l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "0e74a98a13386923"
   },
   {
@@ -5876,7 +6123,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "8f690b952ac23f21"
   },
   {
@@ -5895,7 +6142,7 @@
    "date_confidence": "high",
    "price": "Da €41,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "14f941ac9d43ce17"
   },
   {
@@ -5914,7 +6161,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d4c06c6b1b41f95d14ce/1794495840471/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "9e2bcd295fdd88d2"
   },
   {
@@ -5933,7 +6180,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2025/09/il-volo-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "15ae05e88d74c942"
   },
   {
@@ -5952,7 +6199,7 @@
    "date_confidence": "high",
    "price": "Reg €25",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c05c6bd0c9101437"
   },
   {
@@ -5971,7 +6218,7 @@
    "date_confidence": "high",
    "price": "Reg €11,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "83d1e436c882ff20"
   },
   {
@@ -5990,7 +6237,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a15bb0921bab58ec"
   },
   {
@@ -6009,7 +6256,7 @@
    "date_confidence": "high",
    "price": "Reg €18",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "510440901816b126"
   },
   {
@@ -6028,7 +6275,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a1c94ec803a7c2d7"
   },
   {
@@ -6047,7 +6294,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ba8cf75273a0c8d3"
   },
   {
@@ -6066,7 +6313,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ce55d9c4570fc780"
   },
   {
@@ -6085,7 +6332,7 @@
    "date_confidence": "high",
    "price": "Early €10 (W Free entro l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1880ec70ce56143d"
   },
   {
@@ -6104,7 +6351,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6af5d56dd1c3cd710e4a547e/1794496132780/",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:17",
    "id": "7d32f13b1752f99e"
   },
   {
@@ -6123,7 +6370,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "069d9f727340b9a4"
   },
   {
@@ -6142,7 +6389,7 @@
    "date_confidence": "high",
    "price": "Early €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "59ef6b69b0aba204"
   },
   {
@@ -6161,7 +6408,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/babbo-natale-musical-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "677db6b1313303a5"
   },
   {
@@ -6180,7 +6427,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/michele-bravi-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b4b224c7db6f6ec1"
   },
   {
@@ -6199,7 +6446,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/irama-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "be0d6f1f7fff6f14"
   },
   {
@@ -6218,7 +6465,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "3b90b3ac1ef910ef"
   },
   {
@@ -6237,7 +6484,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/pacifico-torino-2026-omaggio-vanoni-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a1e1e909a46d68fb"
   },
   {
@@ -6256,7 +6503,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "55cf1ad101c0522a"
   },
   {
@@ -6275,7 +6522,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/coca-cola-christmas-truck-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "5f01b293b9c4f2af"
   },
   {
@@ -6294,7 +6541,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci €10 (€15 door)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "050ca44d7bcb5b7d"
   },
   {
@@ -6313,7 +6560,7 @@
    "date_confidence": "high",
    "price": "Early €15 - Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "fd0c98ab895ec686"
   },
   {
@@ -6332,7 +6579,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "766f5e63a5d9b340"
   },
   {
@@ -6351,7 +6598,7 @@
    "date_confidence": "high",
    "price": "Early €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "cd7887630261288f"
   },
   {
@@ -6370,7 +6617,7 @@
    "date_confidence": "high",
    "price": "Reg €10 - Under 23 €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a05407b3bbe7a1a5"
   },
   {
@@ -6389,7 +6636,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/camera-meraviglie-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "65ec86f2b32b3611"
   },
   {
@@ -6408,7 +6655,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/arturo-brachetti-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "d594cfe286175674"
   },
   {
@@ -6427,7 +6674,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/forbici-follia-torino-2026-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "564f5a14c577c750"
   },
   {
@@ -6446,7 +6693,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2025/07/gigi-alessio-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "8775ac2ba0b1a70a"
   },
   {
@@ -6465,7 +6712,7 @@
    "date_confidence": "high",
    "price": "Reg €11,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "65e52e78eabe4244"
   },
   {
@@ -6484,7 +6731,7 @@
    "date_confidence": "high",
    "price": "Early €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "e7c85f2657f3c7af"
   },
   {
@@ -6503,8 +6750,27 @@
    "date_confidence": "high",
    "price": "Free (€10 dopo le 13:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "997aa69a28073848"
+  },
+  {
+   "title": "Do the Reggae XMas Party",
+   "source_id": "imbarchino",
+   "url": "https://www.imbarchino.space/events/do-the-reggae-xmas-party-1",
+   "description": "17:00 - 23:00 Torna il Natale di Do The Reggae per la quarta volta consecutiva: una serata lungo il Po tra roots, dub e reggae, con la crew ai controlli e lə amicə di sempre. Ci si ritrova, si balla e si brinda. Jah no partial.",
+   "category": "club",
+   "venue": "Imbarchino",
+   "address": "",
+   "lat": null,
+   "lon": null,
+   "start": "2026-12-27T16:00:00",
+   "end": "2026-12-27T22:00:00",
+   "all_day": false,
+   "date_confidence": "high",
+   "price": "",
+   "image": "https://static1.squarespace.com/static/5e7e264530df6e33f115bd43/6818b0163d2e710d25581795/6b1144b2e5aaf160a48cae7a/1796294017815/",
+   "fetched_at": "2026-12-03T13:01:17",
+   "id": "2c69662a69959715"
   },
   {
    "title": "Alla scoperta di Morricone a Torino nel 2026: le musiche più famose del Maestro",
@@ -6522,7 +6788,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/01/alla-scoperta-morricone-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "01139b11f8160332"
   },
   {
@@ -6541,7 +6807,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "ca2182c08834f1f9"
   },
   {
@@ -6560,7 +6826,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "32528ef12d6a03d4"
   },
   {
@@ -6579,7 +6845,7 @@
    "date_confidence": "high",
    "price": "Sold out",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "8219b5e3c03475c8"
   },
   {
@@ -6598,7 +6864,7 @@
    "date_confidence": "high",
    "price": "Early €20 - Reg €50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6945757fe84cdbb9"
   },
   {
@@ -6617,7 +6883,7 @@
    "date_confidence": "high",
    "price": "W €20 - M €25",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6c22057f48b4e19f"
   },
   {
@@ -6636,7 +6902,7 @@
    "date_confidence": "high",
    "price": "Early €25",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7962631bd899c82a"
   },
   {
@@ -6655,7 +6921,7 @@
    "date_confidence": "high",
    "price": "Early €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "c682dd19495216bc"
   },
   {
@@ -6674,7 +6940,7 @@
    "date_confidence": "high",
    "price": "Reg €22",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "2f7103d3eb1c174e"
   },
   {
@@ -6693,7 +6959,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/shen-yun-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "e27592b0bf3e5b34"
   },
   {
@@ -6712,7 +6978,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f42bd129811b7942"
   },
   {
@@ -6731,7 +6997,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/fabio-concato-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b5f755fca50dce09"
   },
   {
@@ -6750,7 +7016,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "a8c9ba243b4fdb48"
   },
   {
@@ -6769,7 +7035,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "6488ff7e60922e19"
   },
   {
@@ -6788,7 +7054,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/friends-for-a-legend-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "53f370481d5392c7"
   },
   {
@@ -6807,7 +7073,7 @@
    "date_confidence": "high",
    "price": "Reg €11,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1e4b8acb10d6bb64"
   },
   {
@@ -6826,7 +7092,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "cfad313790889fe5"
   },
   {
@@ -6845,7 +7111,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "11eff150e0516573"
   },
   {
@@ -6864,7 +7130,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/tosca-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "91468508dc11fde2"
   },
   {
@@ -6883,7 +7149,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/enrico-brignano-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "66828efcc8131969"
   },
   {
@@ -6902,7 +7168,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "13e1d2b49760f4f6"
   },
   {
@@ -6921,7 +7187,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://variantebunker.com/wp-content/uploads/2026/11/fanteami-by-anna-brignolo-400x400.jpg",
-   "fetched_at": "2026-12-02T08:21:19",
+   "fetched_at": "2026-12-03T13:01:09",
    "id": "5444280f22caa892"
   },
   {
@@ -6940,7 +7206,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "42b7cc5993430b4b"
   },
   {
@@ -6959,7 +7225,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/02/massimo-ranieri-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "46784d9e4fe80f60"
   },
   {
@@ -6978,7 +7244,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/angelo-pintus-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a8c13970a818e343"
   },
   {
@@ -6997,7 +7263,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/david-lynch-mostra-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "19a7f1a012fc007c"
   },
   {
@@ -7016,7 +7282,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "7720d4e4258dcd9e"
   },
   {
@@ -7035,7 +7301,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "e0f6d82fc614a6af"
   },
   {
@@ -7054,7 +7320,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/eugenio-finardi-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "d816f03d936d77cc"
   },
   {
@@ -7073,7 +7339,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/tedua-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "9300da36ae83ef55"
   },
   {
@@ -7092,7 +7358,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/bryan-adams-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b0ef055978103e62"
   },
   {
@@ -7111,7 +7377,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "121581c04a5059a7"
   },
   {
@@ -7130,7 +7396,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "d255f585efa93a26"
   },
   {
@@ -7149,7 +7415,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/sfera-ebbasta-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "f85f7dc2e5101edb"
   },
   {
@@ -7168,7 +7434,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b317f490fe9ca895"
   },
   {
@@ -7187,7 +7453,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €10 (€15 dopo l'01:00)",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "265237ef500a94c6"
   },
   {
@@ -7206,7 +7472,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €20 - Uni €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b07031e73841f89a"
   },
   {
@@ -7225,7 +7491,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/05/afterhours-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "1231488c5f916574"
   },
   {
@@ -7244,7 +7510,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "37ab6c075b6057fe"
   },
   {
@@ -7263,7 +7529,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "af3296fe2ddc72ec"
   },
   {
@@ -7282,7 +7548,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/05/cioccolato-2027-torino-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7c196ade86ad19d0"
   },
   {
@@ -7301,7 +7567,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/cosmo-venaria-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "ba2f44515bbd22f1"
   },
   {
@@ -7320,7 +7586,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/aldo-cazzullo-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "df475db0768dfbba"
   },
   {
@@ -7339,7 +7605,7 @@
    "date_confidence": "high",
    "price": "Tes. Arci + €5",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b05fb83358d64856"
   },
   {
@@ -7358,7 +7624,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/05/luca-ravenna-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "cf596cee1ba56b5f"
   },
   {
@@ -7377,7 +7643,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "82c656e26de0b9dc"
   },
   {
@@ -7396,7 +7662,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/marina-massironi-otello-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "0c24d4164e821932"
   },
   {
@@ -7415,7 +7681,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/virginia-raffaele-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "1235c41726d98040"
   },
   {
@@ -7434,7 +7700,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "4cfb72da91c68394"
   },
   {
@@ -7453,7 +7719,7 @@
    "date_confidence": "high",
    "price": "Free",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "b6338cb043d43c2a"
   },
   {
@@ -7472,7 +7738,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/gabry-ponte-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "9afd9c7610df59c2"
   },
   {
@@ -7491,7 +7757,7 @@
    "date_confidence": "high",
    "price": "Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "db3884164e48956f"
   },
   {
@@ -7510,7 +7776,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/max-pezzali-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "648b5fda3e2c5444"
   },
   {
@@ -7529,7 +7795,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/angelo-pintus-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "143e7050a04453a1"
   },
   {
@@ -7548,7 +7814,7 @@
    "date_confidence": "high",
    "price": "Early €5 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f1d7a090a1314b11"
   },
   {
@@ -7567,7 +7833,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/danilo-sacco-canta-guccini-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "bef70391c97cdaef"
   },
   {
@@ -7586,7 +7852,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/daniele-silvestri-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "5157223c44e92bd0"
   },
   {
@@ -7605,7 +7871,7 @@
    "date_confidence": "high",
    "price": "Reg €12",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "1499ead5101f6613"
   },
   {
@@ -7624,7 +7890,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/subsonica-torino-2027-2-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "2c96acbea50a8f6d"
   },
   {
@@ -7643,7 +7909,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/giovanni-allevi-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "ec4c9240ce5036bf"
   },
   {
@@ -7662,7 +7928,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/gazzelle-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "ddad58ac22672ebb"
   },
   {
@@ -7681,7 +7947,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/antonello-venditti-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a13fd272dbe81ec4"
   },
   {
@@ -7700,7 +7966,7 @@
    "date_confidence": "high",
    "price": "Early €10 - Reg €15",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "639368f05f7ddb62"
   },
   {
@@ -7719,7 +7985,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/gianna-nannini-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "44636aa16491fbe3"
   },
   {
@@ -7738,7 +8004,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/roberto-saviano-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "68d2f25fa12a8e60"
   },
   {
@@ -7757,7 +8023,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/marco-masini-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "0e58a595930e4c9e"
   },
   {
@@ -7776,7 +8042,7 @@
    "date_confidence": "high",
    "price": "Reg €10",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "0e1bc8363a3afb60"
   },
   {
@@ -7795,7 +8061,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/02/francesco-renga-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "6660d38799ef26d7"
   },
   {
@@ -7814,7 +8080,7 @@
    "date_confidence": "high",
    "price": "Reg €23,50",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "af7149103d9b21a7"
   },
   {
@@ -7833,7 +8099,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/masters-of-magic-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "2ffdbfd8e237ee15"
   },
   {
@@ -7852,7 +8118,7 @@
    "date_confidence": "high",
    "price": "Reg €14",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "78d8bc4fb85a46e7"
   },
   {
@@ -7871,7 +8137,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/carl-brave-torino-concerto-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "85f18cfd2ca5f467"
   },
   {
@@ -7890,7 +8156,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/eros-ramazzotti-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "45c39690813ea234"
   },
   {
@@ -7909,7 +8175,7 @@
    "date_confidence": "high",
    "price": "Reg €20",
    "image": "",
-   "fetched_at": "2026-12-02T08:21:23",
+   "fetched_at": "2026-12-03T13:01:15",
    "id": "f2c9bf0e6fcb8b35"
   },
   {
@@ -7928,7 +8194,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/rockin-1000-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "83b866c2dc1c087e"
   },
   {
@@ -7947,7 +8213,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/flowers-festival-2027-collegno-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "81771a07c29940d6"
   },
   {
@@ -7966,7 +8232,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/03/pinguini-tattici-nucleari-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "b5891910ef1b75c8"
   },
   {
@@ -7985,7 +8251,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/06/olly-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "3dee5bb54fa0a1fe"
   },
   {
@@ -8004,7 +8270,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/08/europride-2027-torino-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "ddd17bc55b34ad9c"
   },
   {
@@ -8023,7 +8289,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/03/achille-lauro-torino-2027-stadio-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "9b81f113fd1f6ec5"
   },
   {
@@ -8042,7 +8308,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/kappa-futurfestival-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "de642e8247bfe7b4"
   },
   {
@@ -8061,7 +8327,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/10/sting-asti-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "2b745221542978cf"
   },
   {
@@ -8080,7 +8346,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/kneecap-flowers-festival-collegno-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "7677b81bbee40171"
   },
   {
@@ -8099,7 +8365,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/claudio-baglioni-asti-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "2f105a38401dfbea"
   },
   {
@@ -8118,7 +8384,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/07/ultimo-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "a7356810c0d3a711"
   },
   {
@@ -8137,7 +8403,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2025/12/claudio-baglioni-torino-2026-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "6232cec2d3bdb6ea"
   },
   {
@@ -8156,7 +8422,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/salone-auto-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "cebb02dfcfa0602a"
   },
   {
@@ -8175,7 +8441,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/marracash-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "93e53c4ff735ad43"
   },
   {
@@ -8194,7 +8460,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/max-angioni-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "e3ec0a05341db6c5"
   },
   {
@@ -8213,7 +8479,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/tananai-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "38cc5560376da1f8"
   },
   {
@@ -8232,7 +8498,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/11/nitto-atp-finals-torino-2027-226x143.jpg",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "43776d531376aac2"
   },
   {
@@ -8251,7 +8517,7 @@
    "date_confidence": "high",
    "price": "",
    "image": "https://www.guidatorino.com/wp-content/uploads/2026/09/alfa-torino-2027-226x143.webp",
-   "fetched_at": "2026-12-02T08:21:18",
+   "fetched_at": "2026-12-03T13:01:07",
    "id": "4d161bbe8741245e"
   }
  ]
